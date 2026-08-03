@@ -104,7 +104,6 @@ level-2/
 **Zain Sial**
 Cybersecurity Student
 🔗 GitHub: [github.com/zainsial866](https://github.com/zainsial866)
-🌐 Portfolio: [zainsial.com](https://zainsial.com)
 
 ---
 
